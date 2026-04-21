@@ -1,0 +1,1 @@
+/home/assane-kane/RustroverProjects/100\ Exercises\ to\ Learn\ Rust/target/debug/task_trait_bounds: /home/assane-kane/RustroverProjects/100\ Exercises\ to\ Learn\ Rust/Traits/TraitBounds/Task/src/main.rs

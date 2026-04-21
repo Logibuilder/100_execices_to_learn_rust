@@ -1,0 +1,1 @@
+/home/assane-kane/RustroverProjects/100\ Exercises\ to\ Learn\ Rust/target/debug/theory_integers: /home/assane-kane/RustroverProjects/100\ Exercises\ to\ Learn\ Rust/ABasicCalculator/Integers/Theory/src/main.rs

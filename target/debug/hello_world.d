@@ -1,0 +1,1 @@
+/home/assane-kane/RustroverProjects/100\ Exercises\ to\ Learn\ Rust/target/debug/hello_world: /home/assane-kane/RustroverProjects/100\ Exercises\ to\ Learn\ Rust/Introduction/GettingStarted/HelloWorld/src/main.rs

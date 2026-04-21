@@ -1,0 +1,37 @@
+type: edu
+files:
+  - name: src/lib.rs
+    visible: true
+    placeholders:
+      - offset: 694
+        length: 16
+        placeholder_text: /* TODO */
+        initial_state:
+          length: 10
+          offset: 694
+        initialized_from_dependency: false
+        encrypted_possible_answer: pQ9QrASYmPNG0WxicTdBucpkR3WujuVu4QplM7zxoOw=
+        selected: true
+        status: Solved
+      - offset: 766
+        length: 22
+        placeholder_text: /* TODO */
+        initial_state:
+          length: 10
+          offset: 760
+        initialized_from_dependency: false
+        encrypted_possible_answer: JeSyq6+rvS9IELSH2GlERTZ8dtz7QurNqn9B9XUpP8w=
+        selected: true
+        status: Solved
+    learner_created: false
+  - name: Cargo.toml
+    visible: false
+    learner_created: false
+  - name: tests/tests.rs
+    visible: false
+    learner_created: false
+status: Solved
+feedback:
+  message: Congratulations!
+  time: "Sun, 08 Mar 2026 01:00:16 UTC"
+record: -1

@@ -1,0 +1,1 @@
+/home/assane-kane/RustroverProjects/100\ Exercises\ to\ Learn\ Rust/target/debug/task_sized_trait: /home/assane-kane/RustroverProjects/100\ Exercises\ to\ Learn\ Rust/Traits/SizedTrait/Task/src/main.rs

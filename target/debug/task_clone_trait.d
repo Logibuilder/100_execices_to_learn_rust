@@ -1,0 +1,1 @@
+/home/assane-kane/RustroverProjects/100\ Exercises\ to\ Learn\ Rust/target/debug/task_clone_trait: /home/assane-kane/RustroverProjects/100\ Exercises\ to\ Learn\ Rust/Traits/CloneTrait/Task/src/main.rs
