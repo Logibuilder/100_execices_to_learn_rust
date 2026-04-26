@@ -1,0 +1,1 @@
+/home/assane-kane/RustroverProjects/100\ Exercises\ to\ Learn\ Rust/target/debug/what_next: /home/assane-kane/RustroverProjects/100\ Exercises\ to\ Learn\ Rust/GoingFurther/Epilogue/What\ next/src/main.rs

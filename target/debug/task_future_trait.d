@@ -1,0 +1,1 @@
+/home/assane-kane/RustroverProjects/100\ Exercises\ to\ Learn\ Rust/target/debug/task_future_trait: /home/assane-kane/RustroverProjects/100\ Exercises\ to\ Learn\ Rust/Futures/FutureTrait/Task/src/main.rs
